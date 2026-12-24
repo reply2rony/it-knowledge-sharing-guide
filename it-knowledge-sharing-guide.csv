@@ -1,0 +1,7 @@
+article_id,title_sample,category,audience,status,owner_role,last_reviewed_sample,review_due_sample
+KB-001,Sample: How to reset a locked account,Accounts,Helpdesk,Published,IT Support,2026-01-10,2026-07-10
+KB-002,Sample: Printer shows offline - first checks,Printing,All staff,Published,IT Support,2026-01-18,2026-07-18
+KB-003,Sample: Connecting to office Wi-Fi,Network,All staff,Published,IT Lead,2026-02-02,2026-08-02
+KB-004,Sample: Slow PC - basic cleanup steps,Devices,Helpdesk,In review,IT Support,2026-02-11,2026-08-11
+KB-005,Sample: Setting up email on a phone,Email,All staff,Draft,IT Support,2026-02-20,2026-08-20
+KB-006,Sample: What to do when a suspicious email arrives,Security,All staff,Published,IT Lead,2026-03-01,2026-09-01
